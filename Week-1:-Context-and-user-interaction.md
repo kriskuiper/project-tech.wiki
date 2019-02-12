@@ -24,7 +24,7 @@ The images consist of a group students/young adults who are partying. Tinder use
 The very simple statement: Match. Chat. Date. perfectly describes what Tinder is as a dating platform.
 
 ### Lexa
-![]()
+![Lexa Homepage](https://user-images.githubusercontent.com/32248471/52623973-e94f0280-2ead-11e9-8c69-c67d196c9c48.png)
 
 #### Description
 At Lexa users can match with singles who are near. When you match on the Lexa website you can send messages and eventually date with each other. They also have a virtual coach named 'Lara' which assists users to find a match.
