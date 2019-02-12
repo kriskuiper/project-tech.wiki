@@ -23,6 +23,8 @@ The images consist of a group students/young adults who are partying. Tinder use
 #### Use of language
 The very simple statement: Match. Chat. Date. perfectly describes what Tinder is as a dating platform.
 
+[Go to the Tinder website](https://tinder.com/?lang=nl)
+
 ### Lexa
 ![Lexa Homepage](https://user-images.githubusercontent.com/32248471/52623973-e94f0280-2ead-11e9-8c69-c67d196c9c48.png)
 
@@ -43,6 +45,8 @@ Couples is a big thing on Lexa, not only is there a big hero image above the fol
 
 #### Use of language
 At Lexa the option to find singles that are near you is a big thing. Also they use an entire section to describe their USP's ('Waarom Lexa').
+
+[Go to the Lexa website](https://www.lexa.nl/)
 
 ## Interviews
 
