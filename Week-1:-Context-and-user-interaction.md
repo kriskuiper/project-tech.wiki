@@ -98,7 +98,7 @@ The language Pepper uses indicates that they're different from other dating site
 
 
 ## Persona
-![]()
+![Picture of a man cycling](https://user-images.githubusercontent.com/32248471/52628614-55ceff00-2eb8-11e9-8936-5208217f438d.jpg)
 Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
 
 ### Description
