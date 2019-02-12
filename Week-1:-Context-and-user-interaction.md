@@ -49,7 +49,7 @@ At Lexa the option to find singles that are near you is a big thing. Also they u
 [Go to the Lexa website](https://www.lexa.nl/)
 
 ### Happn
-![Happn Homepage](https://user-images.githubusercontent.com/32248471/52623973-e94f0280-2ead-11e9-8c69-c67d196c9c48.png)
+![Happn Homepage](https://user-images.githubusercontent.com/32248471/52625415-3bddee00-2eb1-11e9-88d0-d9d41aa4f026.png)
 
 #### Description
 Happn makes it possible for users to find people that they've crossed paths with. Every time when a user has crossed paths with someone else, their profile shows up on the user's timeline. The user can then like that specific person and if they like them back they can start a conversation.
