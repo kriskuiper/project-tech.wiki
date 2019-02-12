@@ -23,7 +23,26 @@ The images consist of a group students/young adults who are partying. Tinder use
 #### Use of language
 The very simple statement: Match. Chat. Date. perfectly describes what Tinder is as a dating platform.
 
+### Lexa
+![]()
 
+#### Description
+At Lexa users can match with singles who are near. When you match on the Lexa website you can send messages and eventually date with each other. They also have a virtual coach named 'Lara' which assists users to find a match.
+
+#### Target audience
+Lexa simply focusses on singles, mainly women singles I think. 
+
+#### What kind of homepage content?
+Lexa's homepage starts with a big fat sign up form. Further down the page there are some USP's, a description of how Lexa works and some success stories.
+
+#### Use of colors
+Lexa also uses orange as there main color, combined with a white background color and purple-ish details.
+
+#### Use of images
+Couples is a big thing on Lexa, not only is there a big hero image above the fold, further down the page there are some more images of couples. The images are either somewhat blurred or have a orange colored glow over them. As with Tinder, the images mainly focus on the appearence of people.
+
+#### Use of language
+At Lexa the option to find singles that are near you is a big thing. Also they use an entire section to describe their USP's ('Waarom Lexa').
 
 ## Interviews
 
