@@ -48,6 +48,29 @@ At Lexa the option to find singles that are near you is a big thing. Also they u
 
 [Go to the Lexa website](https://www.lexa.nl/)
 
+### Happn
+![Happn Homepage](https://user-images.githubusercontent.com/32248471/52623973-e94f0280-2ead-11e9-8c69-c67d196c9c48.png)
+
+#### Description
+Happn makes it possible for users to find people that they've crossed paths with. Every time when a user has crossed paths with someone else, their profile shows up on the user's timeline. The user can then like that specific person and if they like them back they can start a conversation.
+
+#### Target audience
+Happn targets singles (mainly younger adults) who like to meet new people that they've crossed paths with.
+
+#### What kind of homepage content?
+The Happn homepage starts with a simple slogan which describes what Happn actually does: "Find people you've crossed paths with" and has a playable video on the background. Further down the page Happn describes what it does and how the platform works in detail. They also have some so called 'Commitments' which are simply some privacy and connection related details.
+
+#### Use of colors
+In contrast to the first two dating platforms, Happn uses blue as their main color. That implicitly says to me that they're trustworthy.
+
+#### Use of images
+Happn mostly uses images of women on their website. The hero image is a woman that's walking down the street. To describe the app they use profiles of multiple women and to describe their 'Commitments' they use that same profiles again.
+
+#### Use of language
+Happn wants to market themselves as 'the hottest dating app' around. I think that's mainly because of the unique concept.
+
+[Go to the Happn website](https://www.happn.com/en/)
+
 ## Interviews
 
 
