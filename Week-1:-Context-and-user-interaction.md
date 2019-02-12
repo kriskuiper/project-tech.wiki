@@ -72,7 +72,7 @@ Happn wants to market themselves as 'the hottest dating app' around. I think tha
 [Go to the Happn website](https://www.happn.com/en/)
 
 ### Pepper
-[Pepper Homepage](https://user-images.githubusercontent.com/32248471/52627659-32a35000-2eb6-11e9-8143-e19b57aa47da.png)
+![Pepper Homepage](https://user-images.githubusercontent.com/32248471/52627659-32a35000-2eb6-11e9-8143-e19b57aa47da.png)
 
 #### Description
 Pepper profile themselves as 'not just a dating site'. Users can make an account and add a collage of images to their profile because, according to Pepper, an images says more than a thousand words. This makes the profile of the users more in depth than just seeing an image of someone.
