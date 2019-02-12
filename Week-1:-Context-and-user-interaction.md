@@ -3,6 +3,8 @@
 ## Competitive analysis
 
 ### Tinder
+![Tinder Homepage](https://user-images.githubusercontent.com/32248471/52621886-b5251300-2ea8-11e9-8e66-229648823b27.png)
+
 #### Description
 Tinder is an app where singles can get matched based on swiping. If both of the users have 'liked' each other, they are matched and can start a conversation.
 
@@ -11,8 +13,6 @@ Tinder targets his platform mainly on single young adults, students etc.
 
 #### What kind of homepage content?
 The content on the homepage is very simple and straight forward. As a user you can either log in or go to the 'Swipe Life' blog where all kind of content is created around Tinder.
-
-![Tinder Homepage](https://user-images.githubusercontent.com/32248471/52621886-b5251300-2ea8-11e9-8e66-229648823b27.png)
 
 #### Use of colors
 Tinder mainly uses a orange/pink-ish gradient as there main color scheme. Those 'warm' colors also apply to the images they use.
