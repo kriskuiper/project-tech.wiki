@@ -71,6 +71,30 @@ Happn wants to market themselves as 'the hottest dating app' around. I think tha
 
 [Go to the Happn website](https://www.happn.com/en/)
 
+### Pepper
+[]()
+
+#### Description
+Pepper profile themselves as 'not just a dating site'. Users can make an account and add a collage of images to their profile because, according to Pepper, an images says more than a thousand words. This makes the profile of the users more in depth than just seeing an image of someone.
+
+#### Target audience
+According to them, 80% of the users of Pepper are between 25 and 45 years old.
+
+#### What kind of homepage content?
+When you land on the homepage, the first thing you see is this big image of holding hands. With a CTA that says 'Try now for free'. Also there is, as with every researched dating site, an option to log in, in the top right corner. Further down the page you can find some USP's and stories of users.
+
+#### Use of colors
+Pepper uses a dark pink as their main color. Also the hero image has a pink-ish glow over it.
+
+#### Use of images
+In contrast to the earlier researched dating platforms, the images at the Pepper website are more random... Of course you see people smile and all but there are also some random pictures of food and cars. I think that's because the user can make a Pinterest-ish collage on their profile page.
+
+#### Use of language
+The language Pepper uses indicates that they're different from other dating sites. Also they're very descriptive in what they do for the user like having 24/7 support.
+
+[Go to the Pepper website (Dutch)](https://www.pepper.nl/)
+
+
 ## Interviews
 
 
