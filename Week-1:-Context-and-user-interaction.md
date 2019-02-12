@@ -94,20 +94,26 @@ The language Pepper uses indicates that they're different from other dating site
 
 [Go to the Pepper website (Dutch)](https://www.pepper.nl/)
 
-
 ## Interviews
 
 
-## User intentions
+## Persona
+![]()
+Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
 
+### Description
+Bla bla description
 
-## User search
+### User search
+Awesome user search
 
+### User intentions
+Awesome user intentions
 
-## User actions
+### User actions
+Awesome user actions
 
-
-## User interactions (based on competitive analysis)
+## Playful user interactions
 
 
 ## User journeys
