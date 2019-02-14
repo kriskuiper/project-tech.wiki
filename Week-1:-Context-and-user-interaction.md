@@ -102,10 +102,13 @@ The language Pepper uses indicates that they're different from other dating site
 Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
 
 ### Description
-Bla bla description
+**Ricky** is 29 y.o. male who is not only **single**, but also a fanatic road **cyclist** 🚴. Unfortunately he is the only one in his group of mates who cycles 😢 and despite some attempts is still searching for a man or woman to cycle with who he can potentially date 👫.
 
 ### User search
-Awesome user search
+- Man looking for woman 👫 
+- Man looking for man 👬 
+- Woman looking for man 👫 
+- Woman looking for woman 👭 
 
 ### User intentions
 Awesome user intentions
