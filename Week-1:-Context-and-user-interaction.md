@@ -1,4 +1,4 @@
-# From a competitor analysis to a full style guide
+# From a competitive analysis to a full style guide
 
 ## Competitive analysis
 
@@ -111,18 +111,29 @@ Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
 - Woman looking for woman 👭 
 
 ### User intentions
-Awesome user intentions
+- Looking for a cycling mate 🚴
+- Looking for a potential relationship 😍
+- Looking for new friends 👍
 
 ### User actions
-Awesome user actions
+- Fill profile 📱
+- Registering 💻 
+- Show achievements and pictures to others 📈 📷
+- Show cycling gear to other users 🚲 
+- Sending messages 💌
 
 ## Playful user interactions
-
+- Liking 👍
+- Ranking 📊  
 
 ## User journeys
 
 
 ## Style guide
+|Column 1|Column 2|Column 3|
+|:-------|:-------|:-------|
+|Value 1|Value 2|Value 3|
 
+[See full style guide]()
 
 ## Product specs
