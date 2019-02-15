@@ -94,9 +94,6 @@ The language Pepper uses indicates that they're different from other dating site
 
 [Go to the Pepper website (Dutch)](https://www.pepper.nl/)
 
-## Interviews
-
-
 ## Persona
 ![Picture of a man cycling](https://user-images.githubusercontent.com/32248471/52628614-55ceff00-2eb8-11e9-8936-5208217f438d.jpg)
 Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
@@ -125,9 +122,6 @@ Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
 ## Playful user interactions
 - Liking 👍
 - Ranking 📊  
-
-## User journeys
-
 
 ## Style guide
 ![Style Guide part 1](https://user-images.githubusercontent.com/32248471/52842999-0f201580-3101-11e9-9f00-2eaa9ee040f3.png)
