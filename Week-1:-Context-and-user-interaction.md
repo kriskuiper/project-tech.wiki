@@ -131,6 +131,6 @@ Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
 
 ## Style guide
 ![Style Guide part 1](https://user-images.githubusercontent.com/32248471/52842999-0f201580-3101-11e9-9f00-2eaa9ee040f3.png)
-![]()
+![Style Guide part 2](https://user-images.githubusercontent.com/32248471/52843091-573f3800-3101-11e9-8442-e648410188f0.png)
 
 ## Product specs
