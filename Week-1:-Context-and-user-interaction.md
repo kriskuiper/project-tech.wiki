@@ -130,10 +130,7 @@ Source: [Unsplash](https://unsplash.com/search/photos/race-cycling)
 
 
 ## Style guide
-|Column 1|Column 2|Column 3|
-|:-------|:-------|:-------|
-|Value 1|Value 2|Value 3|
-
-[See full style guide]()
+![Style Guide part 1](https://user-images.githubusercontent.com/32248471/52842999-0f201580-3101-11e9-9f00-2eaa9ee040f3.png)
+![]()
 
 ## Product specs
