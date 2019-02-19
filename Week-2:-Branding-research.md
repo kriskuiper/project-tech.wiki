@@ -6,32 +6,34 @@
 Most of the competitors support this by making it able to make a profile where users can upload pictures of themselves and add a 'bio' where they can describe who they are. However, Pepper supports this by only uploading a 'collage' of pictures.
 
 #### What can we learn from it?
-The profile picture and bio is the standard in the field. However, I find the collage of pictures of Pepper a very creative solution.
+The profile picture and bio is the standard in the field. However, I find the collage of pictures of Pepper a very creative solution to make a profile.
 
 ### 2: When I am searching for a date and I don't have a lot of time, I want to list a person, so I can send them a message later.
 
 
 #### How does the competitor handle this?
+Happn makes it possible to like someone by clicking on a heart icon at their profile. The person you liked can like you to, if that's the case then you're matched and can send each other messages. 
 
+Tinder also applies this 'matching' principle by letting the user swipe random people, if they like a person they can swipe them right, if not they can swipe them left. When the other one also likes the user they can send each other messages.
 
 #### What can we learn from it?
-
+Swiping is a very playful and fast way to let someone know you like them.
 
 ### 3: When I am going to an event, I want to easily invite people to come with me, so I can go to that event together.
 
 #### How does the competitor handle this?
-Currently none of the researched competitors support a feature that supports this job story.
+Currently none of the researched competitors support a feature that supports this job story. There is of course Facebook who supports this job story by making it possible to invite friends for an event that the user started.
 
 #### What can we learn from it?
-Inapplicable.
+Just a simple 'invite friends' option will suffice here. However, since CycLove is a dating platform, it would be more like 'invite Josie to event x'.
 
 ### 4: When I've achieved something and I am proud about it, I want to share this with others, so I can start a talk based on that achievement.
 
 #### How does the competitor handle this?
-
+At the researched competitors you can obviously describe that achievement in your bio and then hope that someone who does not like you yet reads that and thinks 'wow'. At Pepper you could add that achievement as a picture to your collage.
 
 #### What can we learn from it?
-
+Just adding that achievement to your bio would seem a bit boring and simple. I think this job story could be fixed by adding a 'status update' feature. The user updates its status, other users who like user x can see that update in their timeline and can like the achievement or status.
 
 ## Sitemap
 
