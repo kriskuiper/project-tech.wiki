@@ -35,6 +35,14 @@ At the researched competitors you can obviously describe that achievement in you
 #### What can we learn from it?
 Just adding that achievement to your bio would seem a bit boring and simple. I think this job story could be fixed by adding a 'status update' feature. The user updates its status, other users who like user x can see that update in their timeline and can like the achievement or status.
 
+### 5: When I am lonely and looking for a relationship online, I want to be able to make an account, so I can let other singles know who I am.
+
+#### How does the competitor handle this?
+Logging in / making an account by giving your email address seems to be the standard. However, Tinder and Lexa make it possible to log in or make an account by using your Facebook profile. Also, Tinder uses a modal to let the user make an account / log in where others have a whole new page for it.
+
+#### What can we learn from it?
+Using Facebook to make the user log in or create an account makes it very easy for the user. However, if I would log in with Facebook I also want to know which kind of data is going to be shared with the app or website in question and who has access to that data.
+
 ## Sitemap
 
 
