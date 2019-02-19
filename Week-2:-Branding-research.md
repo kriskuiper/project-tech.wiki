@@ -47,4 +47,6 @@ Using Facebook to make the user log in or create an account makes it very easy f
 Chosen job story:
 > "When I am lonely and looking for a relationship online, I want to be able to make an account, so I can let other singles know who I am."
 
+![Sitemap 'Make account' feature](https://user-images.githubusercontent.com/32248471/53019098-4883b880-3454-11e9-82bc-8df5209448ca.png)
+
 ## Wireframes
