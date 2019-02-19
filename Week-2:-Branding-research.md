@@ -44,6 +44,7 @@ Logging in / making an account by giving your email address seems to be the stan
 Using Facebook to make the user log in or create an account makes it very easy for the user. However, if I would log in with Facebook I also want to know which kind of data is going to be shared with the app or website in question and who has access to that data.
 
 ## Sitemap
-
+Chosen job story:
+> "When I am lonely and looking for a relationship online, I want to be able to make an account, so I can let other singles know who I am."
 
 ## Wireframes
