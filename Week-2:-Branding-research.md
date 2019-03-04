@@ -43,6 +43,14 @@ Logging in / making an account by giving your email address seems to be the stan
 #### What can we learn from it?
 Using Facebook to make the user log in or create an account makes it very easy for the user. However, if I would log in with Facebook I also want to know which kind of data is going to be shared with the app or website in question and who has access to that data.
 
+### 6: When I am doing an activity like cycling, I want to let others know what I'm doing, so I can talk about my activities with others
+
+#### How does the competitor handle this?
+The competitors currently don't make it possible to update a status in any kind of way.
+
+#### What can we learn from it?
+Not applicable, let's rock this shit.
+
 ## Sitemap
 Chosen job story:
 > "When I am lonely and looking for a relationship online, I want to be able to make an account, so I can let other singles know who I am."
