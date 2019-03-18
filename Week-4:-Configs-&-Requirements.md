@@ -32,3 +32,5 @@ What is it?
 
 
 ## Requirements list
+The Job Story:
+> When I am searching for a date to cycle with, I want to know what others are doing and where they are cycling, so I can find a date that I can cycle with.
