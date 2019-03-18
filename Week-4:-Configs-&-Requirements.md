@@ -21,7 +21,7 @@ function helloWorld() {
 ## Installing extensions
 ### New Theme: Monolite
 *Monolite* is a dark theme that, to me, has an awesome color scheme:
-!(Monolite theme in my editor (VSCode))[path/to/assets]
+!(Monolite theme in my editor)[path/to/assets]
 
 #### Why Monolite?
 Besides the nice colors it also lets me know which parameters or variables I (haven't) used in my code. So it's easier for me to see which variables or parameters I have to use (or delete of course).
@@ -34,7 +34,7 @@ By installing the extension I don't have to run `npm lint` which I've set up to 
 
 ### GitLens
 GitLens lets me see which piece of code was written with which commit, live in my editor:
-!(GitLens in my editor(VSCode))[]
+!(GitLens in my editor)[https://github.com/kriskuiper/project-tech/blob/master/assets/gitlens.png]
 
 #### Why GitLens?
 To me, GitLens is very useful because you can easily see when you've committed some code snippet. I think it will become even more useful when working in a team because you then can see who committed what live in your editor.
