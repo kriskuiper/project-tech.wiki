@@ -37,5 +37,12 @@ What is it?
 
 ### Requirements (MoSCoW)
 * Must have
-   * Some point
+  1. A possibility for the user to update their status
+  2. 
+* Should have
+  * Some point
+* Could have
+  * Some point
+* Would have
+  * Some point
 
