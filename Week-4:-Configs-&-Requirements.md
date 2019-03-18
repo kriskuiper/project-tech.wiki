@@ -2,15 +2,21 @@
 
 ## Installing a code linter
 ### ESLint
-
+ESLint is a JavaScript linter that searches the code for predefined errors. You can define your code standards in the `.eslintrc` file. You can, for example, define that you must always use double quotes when writing a string.
 
 #### Why ESLint?
+ESLint makes my code more bug-free before it runs. It catches syntax and predefined styling rules before the code runs in a live environment. You can define the styling rules in a `.eslintrc`. Some rule that I defined in the `.eslintrc` is that with every string I have to use two quotes around it:
+```js
+// This is okay
+function helloWorld() {
+  return "Hello world"
+}
 
-
-### Prettier
-
-
-#### Why Prettier?
+// Here ESLint will put out an error
+function helloWorld() {
+  return 'Hello world'
+}
+```
 
 
 ## Installing extensions
