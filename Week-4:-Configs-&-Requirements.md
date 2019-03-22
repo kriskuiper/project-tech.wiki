@@ -53,9 +53,9 @@ To me, GitLens is very useful because you can easily see when you've committed s
   1. A possibility for the user to update their status
   2. The users must be able to post where they cycled
   3. The users must be able to post how they experienced their cycling route
-  4. The users must be able to add some images to their posts so they can let others see how awesome it was
 * Should have
   1. The users should have a quick overview of who's cycling near them
+  2. The users must be able to add some images to their posts so they can let others see how awesome it was
 * Could have
   1. The app should know the location of the user so they don't have to fill in their location all the time when adding a new post to the timeline
 * Would have
