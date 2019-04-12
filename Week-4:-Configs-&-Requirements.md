@@ -41,8 +41,17 @@ GitLens lets me see which piece of code was written with which commit, live in m
 #### Why GitLens?
 To me, GitLens is very useful because you can easily see when you've committed some code snippet. I think it will become even more useful when working in a team because you then can see who committed what live in your editor.
 
-## Usability test
+## Usability test results
+I've had three usability tests when the project was half-done. I gave every user the same couple of tasks. After the test they had the ability to give me feedback on the usability and design of the app. Here are the summarized results:
+| User | Tasks        | How did it go? | Caveats
+|------|------|----------------|
+| User 1 | Create an account on Cyclove | The user had some trouble finding the right button for creating an account. The user found the form for creating an account a bit overwhelming because there were no sections. | `none` | | | Go to some other users' post | The user found it very easy to read an other users' post. | | | User 2 | Log in on Cyclove | The user found it relatively easy to log in. | `The buttons were redesigned to not be transparent but blue for this test.` | | Add a post to your feed | The user had some trouble finding how to add a post to their feed. After she found out how she didn't clearly understand what the 'bike' stood for in the 'Add post' form. | | User 3 | Create an account on CycLove | The user easily found the right button to create an account. The form, on the other hand, was a bit overwhelming. | `CSS was turned off for this test` | | Add a post to your feed and then read the first next feedpost | The user found the form of adding a post a bit overwhelming, nevertheless he created the post with some ease and understood the 'bike' label. After creating his own post it was quite easy to read the first next post. | |
 
+### Takeaways from the user tests
+1. Split the form of creating an account up in multiple sections
+2. Split the form of adding a post up in multiple sections
+3. Rewrite some labels of the inputs to be clearer
+4. Website works well without JS and CSS
 
 ## Requirements list
 ### The Job Story:
